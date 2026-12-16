@@ -1,6 +1,10 @@
 call me wane or sua :PP 
+
 close ppl nicknames remain in my close friend nicknames
+
 i love polish and american rap with all my life 
+
 concert goer whenever i can and also 
+
 have no life . c + h is okej and encouraged :6
 
