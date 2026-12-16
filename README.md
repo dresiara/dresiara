@@ -10,3 +10,5 @@ have no life . c + h is okej and encouraged :6
 
 my qsmp faves are multi, gab, quackity, aldo and roier ;;p
 
+if u sexualise pls dont int wme thank u
+
