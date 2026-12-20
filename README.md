@@ -1,6 +1,6 @@
 HI I JUST MADE MY TREE https://decomytree.net/t/cnqhbhdp ❤️🙏❤️🙏
 
-call me wane or sua or dresiara :PP
+call me wane or sua or dresiara
 
 . c + h is okej and encouraged :6
 
