@@ -1,6 +1,6 @@
-call me wane or sua :PP she / her
+call me wane or sua :PP she / he
 
 . c + h is okej and encouraged :6
 
-nuclearcrow defender + gab lvr 💯💘😍
+nuclearcrow, aldoier and everything in between defender + gab lvr 💯💘😍
 
